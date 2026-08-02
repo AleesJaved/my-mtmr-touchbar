@@ -1,0 +1,197 @@
+[
+  {
+    "type": "staticButton", "title": "__KBD__", "align": "left", "width": 36, "bordered": false,
+    "image": {"filePath": "~/Library/Application Support/MTMR/clean-preset/keyboard-emoji.png"},
+    "actions": [
+      {"trigger": "singleTap", "action": "shellScript", "executablePath": "/usr/bin/notifyutil",
+       "shellArguments": ["-p", "io.local.mtmr.show-keyboard-slider"]}
+    ]
+  },
+  {"type": "brightness", "align": "left", "width": 1, "bordered": false, "refreshInterval": 0.4},
+  {
+    "type": "staticButton", "title": "", "align": "left", "width": 36, "bordered": false,
+    "image": {"filePath": "~/Library/Application Support/MTMR/clean-preset/brightness-emoji.png"}
+  },
+  {"type": "brightness", "align": "left", "width": 112, "bordered": false, "refreshInterval": 0.35},
+  {
+    "type": "staticButton", "title": "", "align": "left", "width": 36, "bordered": false,
+    "image": {"filePath": "~/Library/Application Support/MTMR/clean-preset/volume-emoji.png"}
+  },
+  {"type": "volume", "align": "left", "width": 112, "bordered": false},
+  {
+    "type": "staticButton", "title": "▶ Start", "align": "center", "width": 112,
+    "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/super_productivity_action.sh\" >/dev/null 2>&1"]}]
+  },
+  {
+    "type": "staticButton", "title": "🔓", "align": "right", "width": 38,
+    "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/toggle_xvpn.sh\" >/dev/null 2>&1"]}]
+  },
+  {
+    "type": "staticButton", "title": "__MSECONDARY_1__", "align": "right", "width": 1, "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/main_secondary_action.sh\" 1 >/dev/null 2>&1"]}]
+  },
+  {
+    "type": "staticButton", "title": "__MSECONDARY_2__", "align": "right", "width": 1, "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/main_secondary_action.sh\" 2 >/dev/null 2>&1"]}]
+  },
+  {
+    "type": "staticButton", "title": "__MSECONDARY_3__", "align": "right", "width": 1, "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/main_secondary_action.sh\" 3 >/dev/null 2>&1"]}]
+  },
+  {
+    "type": "staticButton", "title": "__MSECONDARY_4__", "align": "right", "width": 1, "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/main_secondary_action.sh\" 4 >/dev/null 2>&1"]}]
+  },
+  {
+    "type": "staticButton", "title": "↶10", "align": "right", "width": 42, "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/seek_media.sh\" -10 >/dev/null 2>&1"]}]
+  },
+  {
+    "type": "staticButton", "title": "↷10", "align": "right", "width": 42, "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/seek_media.sh\" 10 >/dev/null 2>&1"]}]
+  },
+  {"type": "previous", "align": "right", "width": 34, "bordered": false},
+  {"type": "staticButton", "title": "", "align": "right", "width": 3, "bordered": false},
+  {
+    "type": "staticButton", "title": "__MPRIMARY__", "align": "right", "width": 34, "bordered": false,
+    "image": {"filePath": "~/Library/Application Support/MTMR/clean-preset/playpause-emoji.png"},
+    "actions": [
+      {"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+       "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/main_primary_action.sh\" >/dev/null 2>&1"]},
+      {"trigger": "longTap", "action": "shellScript", "executablePath": "/usr/bin/notifyutil", "shellArguments": ["-p", "io.local.mtmr.show-media-panel"]}
+    ]
+  },
+  {"type": "next", "align": "right", "width": 34, "bordered": false},
+  {
+    "type": "group", "title": "", "align": "left", "width": 0, "bordered": false,
+    "items": [
+      {"type": "close", "align": "left", "width": 36, "bordered": false},
+
+      {"type": "staticButton", "title": "__MPS_1_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_1_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 1 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_1_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 1 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_1_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 1 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_2_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_2_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 2 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_2_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 2 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_2_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 2 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_3_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_3_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 3 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_3_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 3 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_3_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 3 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_4_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_4_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 4 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_4_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 4 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_4_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 4 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_5_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_5_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 5 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_5_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 5 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_5_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 5 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_6_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_6_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 6 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_6_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 6 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_6_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 6 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_7_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_7_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 7 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_7_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 7 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_7_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 7 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_8_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_8_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 8 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_8_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 8 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_8_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 8 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_9_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_9_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 9 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_9_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 9 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_9_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 9 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_10_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_10_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 10 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_10_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 10 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_10_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 10 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_11_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_11_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 11 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_11_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 11 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_11_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 11 forward >/dev/null 2>&1"]}]},
+
+      {"type": "staticButton", "title": "__MPS_12_I__", "align": "center", "width": 1, "bordered": false},
+      {"type": "staticButton", "title": "__MPS_12_B__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 12 back >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_12_P__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 12 play >/dev/null 2>&1"]}]},
+      {"type": "staticButton", "title": "__MPS_12_F__", "align": "center", "width": 1, "bordered": false,
+       "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh", "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/media_slot_action.sh\" 12 forward >/dev/null 2>&1"]}]},
+
+      {
+        "type": "staticButton", "title": "🔉", "align": "right", "width": 1,
+        "bordered": false,
+        "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+          "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/toggle_audio.sh\" >/dev/null 2>&1"]}]
+      },
+      {"type": "volume", "align": "right", "width": 150, "bordered": false}
+    ]
+  },
+  {
+    "type": "staticButton", "title": "__BUDS__", "align": "right", "width": 1,
+    "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/toggle_buds_mode.sh\" >/dev/null 2>&1"]}]
+  },
+  {
+    "type": "staticButton", "title": "🎧", "align": "right", "width": 1,
+    "bordered": false,
+    "actions": [{"trigger": "singleTap", "action": "shellScript", "executablePath": "/bin/zsh",
+      "shellArguments": ["-c", "exec \"$HOME/Library/Application Support/MTMR/clean-preset/toggle_audio.sh\" >/dev/null 2>&1"]}]
+  }
+]
